@@ -1,6 +1,6 @@
 # Install Phone PC Remote
 
-Install Phone PC Remote for [Android from Google Play](https://play.google.com/store/apps/details?id=dev.phonepcremote.app) and one desktop companion. Both devices must be able to reach each other on the same local network. Use Google Play for Android updates and Pro purchases. The GitHub 0.1.32 APK is for a fresh sideload and cannot update earlier GitHub or Play installations.
+Install Phone PC Remote for [Android from Google Play](https://play.google.com/store/apps/details?id=dev.phonepcremote.app) and one desktop companion. Both devices must be able to reach each other on the same local network. Use Google Play for Android updates and Pro purchases. The GitHub 0.1.35 APK updates the GitHub 0.1.32 APK; it cannot update Play installations or GitHub APKs 0.1.31 and older.
 
 ## Windows 11 x64
 

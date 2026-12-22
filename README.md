@@ -6,11 +6,11 @@ Use your Android phone to control a Windows or Ubuntu computer on your local net
 
 | Platform | Download | Status |
 | --- | --- | --- |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=dev.phonepcremote.app) · [GitHub APK for fresh sideloads](https://github.com/nilsenj/phone-pc-remote-releases/releases/tag/android-v0.1.32) | Use Google Play for regular updates and Pro purchases |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=dev.phonepcremote.app) · [GitHub APK 0.1.35](https://github.com/nilsenj/phone-pc-remote-releases/releases/tag/android-v0.1.35) | Use Google Play for regular updates and Pro purchases |
 | Windows 11 x64 | [Microsoft Store](https://apps.microsoft.com/detail/9NP7CKV77CRK) | Free MSIX Store app; no EXE installer |
 | Ubuntu 24.04+ amd64 | [`.deb` 0.1.27 beta](https://github.com/nilsenj/phone-pc-remote-releases/releases/tag/desktop-v0.1.27-beta.1) | Beta; physical-hardware and crash recovery validation incomplete |
 
-The 0.1.32 GitHub APK uses a different signing certificate from Google Play and earlier GitHub APKs. It requires a fresh install. Uninstalling can erase pairings or app data. Keep using Google Play for an existing Play installation.
+The 0.1.35 GitHub APK updates the 0.1.32 GitHub APK in place. Its signing certificate differs from Google Play and GitHub APKs 0.1.31 and older, so those need a fresh install. Uninstalling can erase pairings or app data. Keep using Google Play for an existing Play installation.
 
 Phone-as-webcam is available in the Ubuntu beta, not in the Windows MSIX app. Bluetooth control is not offered in the current release. Read the [Ubuntu beta notes](https://github.com/nilsenj/phone-pc-remote-releases/releases/tag/desktop-v0.1.27-beta.1) before using its camera feature.
 
