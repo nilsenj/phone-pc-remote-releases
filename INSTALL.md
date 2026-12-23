@@ -10,11 +10,11 @@ Launch Phone PC Remote on Windows and scan its pairing QR code with the Android 
 
 ## Ubuntu 24.04+ amd64 beta
 
-Download [`Phone.PC.Remote_0.1.27_amd64.deb`](https://github.com/nilsenj/phone-pc-remote-releases/releases/download/desktop-v0.1.27-beta.1/Phone.PC.Remote_0.1.27_amd64.deb) and the matching [`SHA256SUMS.txt`](https://github.com/nilsenj/phone-pc-remote-releases/releases/download/desktop-v0.1.27-beta.1/SHA256SUMS.txt) from the [Ubuntu beta release](https://github.com/nilsenj/phone-pc-remote-releases/releases/tag/desktop-v0.1.27-beta.1). In the directory containing both files, verify and install:
+Download [`Phone.PC.Remote_0.1.28_amd64.deb`](https://github.com/nilsenj/phone-pc-remote-releases/releases/download/desktop-v0.1.28-beta.1/Phone.PC.Remote_0.1.28_amd64.deb) and the matching [`SHA256SUMS.txt`](https://github.com/nilsenj/phone-pc-remote-releases/releases/download/desktop-v0.1.28-beta.1/SHA256SUMS.txt) from the [Ubuntu beta release](https://github.com/nilsenj/phone-pc-remote-releases/releases/tag/desktop-v0.1.28-beta.1). In the directory containing both files, verify and install:
 
 ```sh
 sha256sum -c SHA256SUMS.txt
-sudo apt install ./Phone.PC.Remote_0.1.27_amd64.deb
+sudo apt install ./Phone.PC.Remote_0.1.28_amd64.deb
 ```
 
 Launch from the application menu, then scan the desktop app's pairing QR code with the Android app. Camera and remote-input support depend on kernel modules and desktop-session permissions. The webcam feature needs `v4l2loopback-dkms` and matching kernel headers; Secure Boot may require module signing/enrolment. Do not run the network-facing app as root to work around setup errors.
